@@ -1,3 +1,40 @@
-body{
-    background-color: maroon;
+body {
+    background-color: #f5f6fa;
+    color: #25283b;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+    transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(30, 30, 60, 0.08) !important;
+}
+
+.form-control {
+    border-color: #e1e4eb;
+}
+
+.form-control:focus {
+    border-color: #7665df;
+    box-shadow: 0 0 0 0.2rem rgba(118, 101, 223, 0.15);
+}
+
+.btn-primary {
+    background-color: #6654d9;
+    border-color: #6654d9;
+}
+
+.btn-primary:hover {
+    background-color: #5140bd;
+    border-color: #5140bd;
+}
+
+.info-panel {
+    background: white;
+    border: 1px solid #ececf2;
 }
